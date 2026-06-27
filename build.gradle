@@ -3,9 +3,9 @@ plugins {
     id 'com.github.node-gradle.node'
 }
 
-group = 'com.gcommunity'
+group = 'com.kaida2.gather'
 version = '1.0.0'
-description = 'GCommunity AI Studio App'
+description = 'Gather App'
 
 repositories {
     mavenCentral()
